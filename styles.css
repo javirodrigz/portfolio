@@ -122,9 +122,6 @@ h1 em { font-family: var(--serif); font-weight: 500; }
 .media-cta span[aria-hidden="true"], .button span[aria-hidden="true"] { flex: 0 0 auto; display: grid; place-items: center; width: 2.25rem; height: 2.25rem; background: var(--gold); border-radius: 50%; transition: transform 180ms ease; }
 .media-cta:hover, .button:hover { background: var(--gold); color: var(--ink); border-color: var(--gold); }
 .media-cta:hover span[aria-hidden="true"], .button:hover span[aria-hidden="true"] { transform: translate(2px, -2px); }
-.case--text .case-story { position: static; max-width: 58rem; }
-.case--text .case-story dl { margin: 0; }
-.case--text .case-header h3 { overflow-wrap: anywhere; }
 .case-story { position: sticky; top: 5rem; display: flex; flex-direction: column; justify-content: space-between; padding: 0; }
 dl { display: grid; gap: 2rem; margin-bottom: 3rem; }
 dl > div { position: relative; display: block; padding: 1.25rem 1.35rem 1.35rem 3.2rem; background: color-mix(in srgb, var(--case-surface) 76%, transparent); border-radius: 0.5rem; box-shadow: inset 0 0 0 1px rgba(17, 43, 74, 0.1); }
